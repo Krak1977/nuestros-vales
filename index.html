@@ -147,8 +147,8 @@ function loadUsed(){
     const raw = localStorage.getItem(KEY);
     if (raw) return JSON.parse(raw);
   } catch(e) {}
-  // Estado igual que en la app de la biblioteca: el vale nº 1 ya se usó el 26 de diciembre de 2026 a las 17:58.
-  const seed = { "0": "2026-12-26T17:58:00+01:00" };
+  // Todos los vales empiezan disponibles: el vale nº 1 se reactivó.
+  const seed = {};
   try { localStorage.setItem(KEY, JSON.stringify(seed)); } catch(e) {}
   return seed;
 }
